@@ -4,7 +4,7 @@ Public legal documents for the [Routa](https://github.com/ProfetGit/Routa) mobil
 
 Hosted via GitHub Pages:
 
-- Privacy Policy: <https://ProfetGit.github.io/Routa-legal/privacy-policy>
-- Terms of Service: <https://ProfetGit.github.io/Routa-legal/terms-of-service>
+- Privacy Policy: <https://profetgit.github.io/Routa-legal/privacy-policy>
+- Terms of Service: <https://profetgit.github.io/Routa-legal/terms-of-service>
 
 To enable hosting: repo Settings → Pages → Source = `main` branch, root.
