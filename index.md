@@ -1,12 +1,5 @@
 ---
-title: Routa Legal
+layout: null
 ---
-
-# Routa Legal
-
-Routa is a mobile drinking game for adults. These pages are the legal documents required by Google Play and the Apple App Store.
-
-- [Privacy Policy](privacy-policy)
-- [Terms of Service](terms-of-service)
-
-For any privacy or legal question, contact: [routa.game.app@gmail.com](mailto:routa.game.app@gmail.com).
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Routa</title><meta http-equiv="refresh" content="0; url=https://routagame.com/"><link rel="canonical" href="https://routagame.com/"><meta name="robots" content="noindex"></head><body><p>This page has moved: <a href="https://routagame.com/">https://routagame.com/</a></p></body></html>
